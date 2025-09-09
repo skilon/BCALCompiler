@@ -1,0 +1,32 @@
+{
+  "id": "efc1b46d-c8ae-40cd-85e4-0994a39d2b8b",
+  "name": "BC AL Compiler",
+  "publisher": "Western Computer, Inc.",
+  "version": "1.0.20250909.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 85390,
+      "to": 85399
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
